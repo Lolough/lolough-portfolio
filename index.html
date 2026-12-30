@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <link rel="stylesheet" href="style.css">
+
+        <script defer src="script.js"></script> 
+
+        <!-- video background -->
+       <video autoplay muted loop id="myVideo">
+        <source src="background images/V3-0001_.00000000.mp4" type="video/mp4">
+      </video>
+      <title>Porfolio HTML</title>
+    </head>
+
+        <body>
+
+            <div class="banner">
+                <h1 id="name">Angel Gonzalez <br> 3D Artist / Graphic Designer</h1>
+            </div>
+
+            <!-- centerblock behind the information, in front of the video-->
+            <div id="centerblock">
+                <!-- background -->
+                 <img id="backdrop" src="Portfolio 2D work (8)/logo.png">
+                <!-- header -->
+                <div id="optionA">
+                    <img id="photo1" src="Portfolio 2D work (8)/Lough.jpg">
+
+                    <p id="twoDText">I am a 2D and 3D artist with practice in 
+                        modeling, animating, poster design, advertising, and 
+                        video editing. for my practice I work on some streaming,
+                        and photography projects. Please feel free to click on 
+                        the tabs below to see some of my work, or email me if you
+                        have any questions.
+                    </p>
+                </div>
+
+                <!-- works-->
+                <div class="optionB">
+                    <div class="graphic"><a href="digimon_page.html"><img src="thumbnails/1st thumbnails/thumbnail-1.jpg"></a></div>
+                    <div class="graphic"><a href="game_boards.html"><img src="thumbnails/2nd thumbnails/thumbnail-2.jpg"></a></div>
+                    <div class="graphic"><a href="3d_page.html"><img src="thumbnails/3rd thumbnails/thumbnail-3.jpg"></a></div>
+                </div>>
+
+                <!--<div class="optionB-popup">
+                    <span>&times;</span>
+                    <img src="Portfolio 2D work (8)/Da_Spiff_backdrop.jpg" alt="">>
+                    <label id="counterlabel-1"></label>
+                    <button id="likes" onclick="likes();">Likes</button>
+
+                </div>-->
+            </div>
+
+            <script src="script.js"></script> 
+            <!--<script>
+            document.querySelectorAll('.optionB img').forEach(graphic => {
+                graphic.onclick = () =>{
+                    document.querySelector('.optionB-popup').style.display = 'block';
+                    document.querySelector('.optionB-popup img').src = graphic.getAttribute('src');
+                }
+            });
+            
+                    document.querySelector('.optionB-popup span').onclick = () =>{
+                    document.querySelector('.optionB-popup').style.display = 'none';
+                    }
+            </script>-->
+ 
+                <!-- Contact info -->
+            <div class="contactinfo">
+                <div id="contactBlock">
+
+                    <div id="pe">
+                        <p id="cit">Phone: (917) 557-7634</p>
+                        <p id="cit">Email: <a href= "mailto:angel.gonzalez-rivera@proton.me">Angel.Gonzalez-Rivera@proton.me</a></p>
+                    </div>
+            
+                    <div id="sm">
+                        <p id="cit"><a target="_blank" href="https://www.instagram.com/a.g.gonzalez.rivera/"><img src="">Instagram</a></p>
+                        <p id="cit"><a target="_blank" href="https://www.linkedin.com/in/angel-gonzalez-lolough/"><img src="">Linkedin</a></p>
+                    </div>
+                </div>
+            </div>
+            <script src="script.js"></script> 
+        </body>
+</html>

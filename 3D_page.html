@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <link rel="stylesheet" href="style-3d_page.css">
+
+        <script defer src="script.js"></script> 
+
+        <!-- video background -->
+       <video autoplay muted loop id="myVideo">
+        <source src="background images/V3-0001_.00000000.mp4" type="video/mp4">
+      </video>
+      <title>Porfolio Digimon Page</title>
+    </head>
+
+        <body>
+
+            <div class="banner">
+                <h1 id="name">3D Settings</h1>
+            </div>
+
+            <!-- centerblock behind the information, in front of the video-->
+            <div id="centerblock">
+                <!-- background -->
+                 <img id="backdrop" src="Portfolio 2D work (8)/logo.png">
+
+                <!-- works-->
+                <div class="optionB">
+                    <div id="arenas">
+                        <div class="graphic_a">
+                            <img src="3D_Settings/1v1_arena.jpg">
+                        </div>
+                            <p id="arena_description">This 3D project was a 
+                                setting I created for a video game at Bronx Net. 
+                                The draft was a futuristic arena for match. The 
+                                monitor in the middle was to show the lights looking 
+                                glitching out was something I figured out when messing 
+                                with textures in unreal engine.
+                            </p>
+                        <div class="graphic_b">
+                            <img src="3D_Settings/1v1_arena_2.jpg">
+                        </div>
+                    </div>
+
+                    <div id="Theater_lobby">
+                        <div class="graphic_c">
+                            <img src="3D_Settings/theater_lobby_1st.jpg">
+                        </div>
+                            <p id="Lobby_description"> Creating a theater lobby with basic 
+                                shapes on 3DS Max for a short film when working at "TAP" 
+                                (The Animation Project). The idea was simple, everything 
+                                was done with box moddeling and keeping the poly count low
+                                 for quick render to show the concept.
+
+                            </p>
+                    </div>
+
+                <div class="optionB-popup">
+                    <span>&times;</span>
+                    <img src="Portfolio 2D work (8)/Da_Spiff_backdrop.jpg" alt="">
+                </div>
+                
+            </div>
+
+            <script src="script.js"></script> 
+            <!--<script>
+            document.querySelectorAll('.optionB img').forEach(graphic => {
+                graphic.onclick = () =>{
+                    document.querySelector('.optionB-popup').style.display = 'block';
+                    document.querySelector('.optionB-popup img').src = graphic.getAttribute('src');
+                }
+            });
+            
+                    document.querySelector('.optionB-popup span').onclick = () =>{
+                    document.querySelector('.optionB-popup').style.display = 'none';
+                    }
+            </script>-->
+ 
+                <!-- Contact info -->
+            <div class="contactinfo">
+                <div id="contactBlock">
+
+                    <div id="pe">
+                        <p id="cit"><a href="index.html"> Click Here For Home Page</a></p>
+                    </div>
+                </div>
+            </div>
+            <script src="script.js"></script> 
+        </body>
+</html>

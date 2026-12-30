@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <link rel="stylesheet" href="style-game_boards.css">
+
+        <script defer src="script.js"></script> 
+
+        <!-- video background -->
+       <video autoplay muted loop id="myVideo">
+        <source src="background images/V3-0001_.00000000.mp4" type="video/mp4">
+      </video>
+      <title>Game boards</title>
+    </head>
+
+        <body>
+
+            <div class="banner">
+                <h1 id="name">Game Boards</h1>
+            </div>
+
+            <!-- centerblock behind the information, in front of the video-->
+            <div id="centerblock">
+                <!-- background -->
+                 <img id="backdrop" src="Portfolio 2D work (8)/logo.png">
+
+                <!-- works-->
+                <div class="optionB">
+                    <div id="Digimon_Board">
+                        <div class="graphic_a">
+                            <img src="gameboards/digimon/digimon_game_board.jpg">
+                        </div>
+                            <p id="Digimon_description">I wanted a gameboard to play the Digimon TCG,
+                                so I made my own. It is using the layout for the official game and added
+                                red and blue gradient into the board with some digital overlay on the logo.
+                                The final product is on a cardboard gameboard.
+                            </p>
+                    </div>
+                    <div id="Yugioh_board">
+                        <div class="graphic_b">
+                            <img src="gameboards/yugioh/yugioh_game_board.jpg">
+                        </div>
+                            <p id="Yugioh_description"> My friends enjoyed playing yu-gi-oh so I made one for 
+                                them to play on. The design is simple enough to replicate and I just had to add
+                                the yu-gi-oh set up to the design. It is also placed on a cardboard gameboard.
+                            </p>
+                    </div>
+                </div>
+
+                <div class="optionB-popup">
+                    <span>&times;</span>
+                    <img src="Portfolio 2D work (8)/Da_Spiff_backdrop.jpg" alt="">
+                </div>
+                
+            </div>
+
+            <script src="script.js"></script> 
+            <!--<script>
+            document.querySelectorAll('.optionB img').forEach(graphic => {
+                graphic.onclick = () =>{
+                    document.querySelector('.optionB-popup').style.display = 'block';
+                    document.querySelector('.optionB-popup img').src = graphic.getAttribute('src');
+                }
+            });
+            
+                    document.querySelector('.optionB-popup span').onclick = () =>{
+                    document.querySelector('.optionB-popup').style.display = 'none';
+                    }
+            </script>-->
+ 
+                <!-- Contact info -->
+            <div class="contactinfo">
+                <div id="contactBlock">
+
+                    <div id="pe">
+                        <p id="cit"><a href="index.html"> click here for Home page</a></p>
+                    </div>
+                </div>
+            </div>
+            <script src="script.js"></script> 
+        </body>
+</html>

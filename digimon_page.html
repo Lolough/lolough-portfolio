@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <link rel="stylesheet" href="style-digimon_page.css">
+
+        <script defer src="script.js"></script> 
+
+        <!-- video background -->
+       <video autoplay muted loop id="myVideo">
+        <source src="background images/V3-0001_.00000000.mp4" type="video/mp4">
+      </video>
+      <title>Porfolio Digimon Page</title>
+    </head>
+
+        <body>
+
+            <div class="banner">
+                <h1 id="name">Digimon Dreams</h1>
+            </div>
+
+            <!-- centerblock behind the information, in front of the video-->
+            <div id="centerblock">
+                <!-- background -->
+                 <img id="backdrop" src="Portfolio 2D work (8)/logo.png">
+
+                <!-- works-->
+                <div class="optionB">
+                    <div id="Terriermon">
+                        <div class="graphic">
+                            <img src="Digimon Edits/Terriermon Dreams/Terriermon dreams final.jpg">
+                        </div>
+                            <p id="Terriermon_description">This is a poster design for Terriermon I created by hand and colored in using photoshop.
+                                After drawing out the initial design I found some images of megagargomon and rapidmon, and used placed
+                                them in the stars using a layermask. The Terriermon is hand drawn and so is the backdrop. the sky was 
+                                created using a blue backdrop and adding dust. The grass was done using AI from photoshop and it was all
+                                covered in a dark blue overlay to add a night time effect.
+                            </p>
+                    </div>
+                    <div id="Bearmon">
+                        <div class="graphic">
+                            <img src="Digimon Edits/Bearmon Dreams/Bearmon dreams.jpg">
+                        </div>
+                            <p id="Bearmon_description">This is a design of Bearmon sleeping in the woods. I changed the background to wilderness and
+                            just like with Terriermon, I found the images of Marsmon and Baihoumon, used the layermask to place them 
+                            in the dream bubbles. The difference here is the trees and bearmon were hand drawn, the grass was done using
+                            texture brush in photoshop and the far back behind the trees is the part using AI to fill up the empty space.
+                            </p>
+                    </div>
+
+                    <div id="Dorumon">
+                        <div class="graphic">
+                            <img src="Digimon Edits/Dorumon Dreams/Dorumon dreams.jpg">
+                        </div>
+                        <p id="Dorumon_description">Dorumon dreams was done with the same concept. the entire composite was done using images online
+                            after sketching out the concept. I wanted to dive deeper in the AI tool so I got the floor and sky using Ai
+                            the stars were dust added to the night sky and I changed the colors to add a fictional air to the poster. There
+                            is a light purple overlay to add a dreamy effect to the poster.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="optionB-popup">
+                    <span>&times;</span>
+                    <img src="Portfolio 2D work (8)/Da_Spiff_backdrop.jpg" alt="">
+                </div>
+                
+            </div>
+
+            <script src="script.js"></script> 
+            <!--<script>
+            document.querySelectorAll('.optionB img').forEach(graphic => {
+                graphic.onclick = () =>{
+                    document.querySelector('.optionB-popup').style.display = 'block';
+                    document.querySelector('.optionB-popup img').src = graphic.getAttribute('src');
+                }
+            });
+            
+                    document.querySelector('.optionB-popup span').onclick = () =>{
+                    document.querySelector('.optionB-popup').style.display = 'none';
+                    }
+            </script>-->
+ 
+                <!-- Contact info -->
+            <div class="contactinfo">
+                <div id="contactBlock">
+
+                    <div id="pe">
+                        <p id="cit"><a href="index.html"> click here for Home page</a></p>
+                    </div>
+                </div>
+            </div>
+            <script src="script.js"></script> 
+        </body>
+</html>
